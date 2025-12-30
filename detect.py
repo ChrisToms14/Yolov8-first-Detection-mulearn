@@ -1,12 +1,12 @@
 from ultralytics import YOLO
 
-# Load a pre-trained YOLOv8n model
-model = YOLO("yolov8n.pt")
+# Initialize the YOLOv8 nano model
+yolo_model = YOLO("yolov8n.pt")
 
-# Run detection on an online image
-results = model("https://ultralytics.com/images/bus.jpg")
+# Perform object detection on a sample image
+detection_results = yolo_model("https://ultralytics.com/images/bus.jpg")
 
-# Save the output image
-results[0].save(filename="results.jpg")
+# Save the detected output image
+detection_results[0].save(filename="results.jpg")
 
-print("Detection complete! Output saved as results.jpg")
+print("Object detection completed. Output saved as results.jpg")
