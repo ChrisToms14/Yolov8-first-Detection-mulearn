@@ -1,32 +1,33 @@
-# YOLOv8 – First Object Detection Model
+# YOLOv8 Object Detection – Starter Project
 
-A simple YOLOv8 object detection script using a pre-trained model.  It includes detection results and requirements for quick setup.
+This repository showcases a **beginner-friendly object detection project** built using **YOLOv8**. The aim is to demonstrate how to perform inference with a pre-trained model and visualize detection results with minimal setup.
 
----
-
-## 📌 Project Overview
-
-This repository contains my first **YOLOv8 object detection project**, created as part of the **µLearn AI Quickstart Task**.
-
-The project:
-
-- Loads a pre-trained **YOLOv8n** model from the `ultralytics` library  
-- Runs detection on a sample image (`https://ultralytics.com/images/bus.jpg`)  
-- Saves the output image with bounding boxes as **`results.jpg`**  
-- (Optional) Supports **live webcam detection** using OpenCV
+This project was completed as part of the **µLearn AI Quickstart Task**.
 
 ---
 
-## 📁 Repository Contents
+## 🔍 Project Summary
+
+In this project, I:
+
+- Utilized the **YOLOv8 nano (YOLOv8n)** pre-trained model from the `ultralytics` library  
+- Performed object detection on a sample image  
+- Generated an output image with bounding boxes (`results.jpg`)  
+- Included optional support for **real-time webcam detection**
+
+The project is intentionally kept simple to help beginners understand the YOLOv8 workflow.
+
+---
+
+## 📂 Project Structure
 
 ```text
 your-repo-name/
-│── detect.py          # Main YOLOv8 inference script
-│── requirements.txt   # Python dependencies
+│── detect.py          # Script for image-based YOLOv8 inference
+│── requirements.txt   # Required Python libraries
 │── results.jpg        # Output image with detected objects
-│── README.md          # Project documentation (this file)
+│── README.md          # Project documentation
 ```
-
 ## 🛠 Requirements
 
 - Python 3.8+
@@ -36,11 +37,8 @@ your-repo-name/
 **Dependencies listed in `requirements.txt`:**
 - `ultralytics`
 - `opencv-python`
-> If you are not using the webcam version, you may remove `opencv-python`.
 
----
-
-## 🚀 Setup & Installation
+##  🚀 Installation & Setup
 
 ### 1. Create and activate a virtual environment
 
@@ -70,32 +68,18 @@ python detect.py
 - This will: Load the YOLOv8n model -> Perform detection on the bus image -> Save output as results.jpg
 - You will find results.jpg in the root of your repository.
 
-### 🎥 Optional: Live Webcam Detection
+## 🧠 Model Information
 
-If you want to use your laptop’s webcam:
-
-1. Ensure `opencv-python` is installed  
-2. Use the webcam detection script (e.g., `detect_webcam.py`)  
-3. Run the script:
-
-```bash
-python detect_webcam.py
-```
-
-Press q to quit the webcam window.
-
-## 🧠 YOLOv8 Used
-
-This project uses **YOLOv8n (nano version)**, which is:
+This project uses **YOLOv8n**, the nano variant of YOLOv8, which is:
 
 - Lightweight  
 - Fast  
-- Perfect for beginners and low-end hardware  
+- Suitable for low-resource systems  
+- Ideal for learning and experimentation  
 
-**Model Reference:**  
-https://docs.ultralytics.com/
+---
 
-## ✔️ Final Output
+## ✅ Output
 
-- The detection result (`results.jpg`) includes bounding boxes for detected objects.  
-- You can replace the sample image with any file path to test custom images.
+- `results.jpg` displays detected objects with bounding boxes  
+- You can test custom images by updating the image path in the script  
